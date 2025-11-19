@@ -1,0 +1,17 @@
+
+{
+  "version": 2,
+  "redirects": [
+    {
+      "source": "/teachwise.ai/:path*",
+      "destination": "https://teachwise.mpaiapps.com/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/teachwise.ai",
+      "destination": "https://teachwise.mpaiapps.com",
+      "permanent": false
+    }
+  ]
+}
+
